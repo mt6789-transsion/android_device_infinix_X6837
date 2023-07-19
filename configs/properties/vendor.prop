@@ -62,6 +62,10 @@ ro.vendor.connsys.dedicated.log.port=bt,wifi,gps,mcu
 ro.vendor.connsys.dedicated.log=0
 vendor.connsys.driver.ready=no
 
+# DRM
+drm.service.enabled=true
+ro.netflix.bsp_rev=MTK6789-35965-1
+
 # FM
 ro.vendor.fm.platform=mt6631_6635
 
