@@ -1,5 +1,9 @@
 ## x6837 package version: X6837-H897CFQRAbAc-T-BASE-260113V567, unless stated otherwise
 
+# AEE
+vendor/lib/libaedv.so
+vendor/lib64/libaedv.so
+
 # Audio
 vendor/lib/libbwc.so
 vendor/lib/libkaraoke.so
