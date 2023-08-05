@@ -58,3 +58,5 @@ genfscon sysfs /devices/platform/soc/18000000.consys/wakeup                     
 genfscon sysfs /devices/platform/soc/1f000000.mdp/wakeup                                                                  u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/soc/1f000000.mmlsys_config/wakeup                                                        u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/virtual/input/input2/wakeup                                                                       u:object_r:sysfs_wakeup:s0
+# Extcon
+genfscon sysfs /devices/platform/extcon_usb/extcon/extcon0/cable.1/name    u:object_r:sysfs_extcon:s0
