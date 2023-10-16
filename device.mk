@@ -302,7 +302,8 @@ PRODUCT_COPY_FILES += \
 # Overlays
 PRODUCT_ENFORCE_RRO_TARGETS := *
 PRODUCT_PACKAGES += \
-    FrameworksResTarget
+    FrameworksResTarget \
+    SettingsResTarget
 
 # Permissions
 PRODUCT_COPY_FILES += \
