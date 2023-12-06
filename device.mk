@@ -84,6 +84,24 @@ PRODUCT_PACKAGES += \
 # Include GSI keys
 $(call inherit-product, $(SRC_TARGET_DIR)/product/developer_gsi_keys.mk)
 
+# Init files
+PRODUCT_PACKAGES += \
+    fstab.mt6789 \
+    fstab.mt6789.vendor_ramdisk \
+    init.connectivity.common.rc \
+    init.connectivity.rc \
+    init.insmod.mt6789.cfg \
+    init.insmod.sh \
+    init.modem.rc \
+    init.mt6789.rc \
+    init.mt6789.usb.rc \
+    init.mtkgki.rc \
+    init.project.rc \
+    init.recovery.usb.rc \
+    init.sensor_2_0.rc \
+    init_connectivity.rc \
+    ueventd.mt6789.rc
+
 # Kernel
 PRODUCT_ENABLE_UFFD_GC := true
 PRODUCT_CHECK_PREBUILT_MAX_PAGE_SIZE := false
