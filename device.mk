@@ -73,6 +73,24 @@ PRODUCT_PROPERTY_OVERRIDES += \
     dalvik.vm.heapstartsize=24m \
     dalvik.vm.heaptargetutilization=0.46
 
+# Display
+PRODUCT_PACKAGES += \
+    android.hardware.memtrack-service.mediatek
+
+PRODUCT_PACKAGES += \
+    android.hardware.graphics.allocator-V2-ndk.vendor \
+    android.hardware.graphics.allocator@4.0.vendor \
+    android.hardware.graphics.common-V7-ndk.vendor \
+    android.hardware.graphics.composer3-V4-ndk.vendor \
+    android.hardware.graphics.mapper@4.0.vendor \
+    dmabuf_dump \
+    libdmabufheap.vendor \
+    libdrm.vendor \
+    libgralloctypes.vendor \
+    libgrallocusage.vendor \
+    libion.vendor \
+    libui.vendor
+
 # Dynamic partitions
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 
