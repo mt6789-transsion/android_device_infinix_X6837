@@ -54,6 +54,50 @@ BOARD_SHIPPING_API_LEVEL := 31
 PRODUCT_SHIPPING_API_LEVEL := 31
 PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
 
+# Audio
+$(call soong_config_set,android_hardware_audio,run_64bit,true)
+$(call soong_config_set_bool,android_hardware_audio,skip_speaker_layout_channel_mask_field,true)
+PRODUCT_PACKAGES += \
+    android.hardware.audio.effect@7.0-impl:64 \
+    android.hardware.audio.service \
+    android.hardware.audio@7.0-impl:64 \
+    android.hardware.bluetooth.audio-impl:64 \
+    android.hardware.soundtrigger@2.3-impl:64
+
+PRODUCT_PACKAGES += \
+    audio.bluetooth.default:64 \
+    audio.primary.default:64 \
+    audio.r_submix.default:64 \
+    audio.usb.default:64
+
+PRODUCT_PACKAGES += \
+    audio_policy.stub:64 \
+    audioclient-types-aidl-cpp.vendor:64 \
+    libalsautils:64 \
+    libaudiofoundation.vendor:64 \
+    libaudiopreprocessing:64 \
+    libaudioroute.vendor:64 \
+    libbluetooth_audio_session:64 \
+    libbundlewrapper:64 \
+    libdownmix:64 \
+    libdynproc:64 \
+    libeffectproxy:64 \
+    libhapticgenerator:64 \
+    libldnhncr:64 \
+    libnbaio_mono:64 \
+    libopus.vendor:64 \
+    libprocessgroup.vendor:64 \
+    libreverbwrapper:64 \
+    libtinycompress:64
+
+PRODUCT_COPY_FILES += \
+    $(call find-copy-subdir-files,*,$(LOCAL_PATH)/configs/audio/,$(TARGET_COPY_OUT_VENDOR)/etc)
+
+PRODUCT_COPY_FILES += \
+    frameworks/av/services/audiopolicy/config/bluetooth_audio_policy_configuration_7_0.xml:$(TARGET_COPY_OUT_VENDOR)/etc/bluetooth_audio_policy_configuration.xml \
+    frameworks/av/services/audiopolicy/config/r_submix_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/r_submix_audio_policy_configuration.xml \
+    frameworks/av/services/audiopolicy/config/usb_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/usb_audio_policy_configuration.xml
+
 # Boot control HAL
 PRODUCT_PACKAGES += \
     android.hardware.boot-service.default_recovery \
