@@ -72,6 +72,9 @@ ro.vendor.fm.platform=mt6631_6635
 # FUSE passthrough
 persist.sys.fuse.passthrough.enable=true
 
+# Gatekeeper
+ro.hardware.gatekeeper=trustonic
+
 # GPS
 ro.vendor.gps.chrdev=gps_drv_stp
 ro.vendor.mtk_agps_app=1
