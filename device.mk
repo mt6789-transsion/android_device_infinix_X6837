@@ -257,6 +257,14 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     libnetutils.vendor
 
+# Keymint
+PRODUCT_PACKAGES += \
+    android.hardware.security.keymint-V1-ndk.vendor:64 \
+    android.hardware.security.rkp-V3-ndk.vendor:64 \
+    android.hardware.security.secureclock-V1-ndk.vendor:64 \
+    android.hardware.security.sharedsecret-V1-ndk.vendor:64 \
+    libcppbor_external.vendor:64
+
 # Lights
 PRODUCT_PACKAGES += \
     android.hardware.light-service.lineage
