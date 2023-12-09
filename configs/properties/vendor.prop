@@ -241,6 +241,9 @@ ro.vendor.radio.max.multisim=dsds
 ro.vendor.sim_me_lock_mode=3
 telephony.active_modems.max_count=2
 
+# Sensor
+ro.vendor.mtk.sensor.support=yes
+
 # SoC
 ro.soc.manufacturer=Mediatek
 ro.soc.model=MT6789V/CD
