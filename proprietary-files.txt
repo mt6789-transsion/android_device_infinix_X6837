@@ -1258,6 +1258,11 @@ system/bin/kpoc_charger
 system/etc/init/kpoc_charger.rc
 system/lib64/libshowlogo.so
 
+# Connectivity
+vendor/bin/wmt_launcher
+vendor/bin/wmt_loader
+vendor/etc/init/init.wmt_drv.rc
+
 # Display
 vendor/lib64/libaal_mtk.so
 vendor/lib64/mt6789/libaalservice.so;SYMLINK=vendor/lib64/libaalservice.so
