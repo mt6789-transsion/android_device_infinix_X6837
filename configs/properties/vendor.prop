@@ -62,6 +62,9 @@ ro.vendor.connsys.dedicated.log.port=bt,wifi,gps,mcu
 ro.vendor.connsys.dedicated.log=0
 vendor.connsys.driver.ready=no
 
+# Crypto
+ro.crypto.volume.filenames_mode=aes-256-cts
+
 # DRM
 drm.service.enabled=true
 ro.netflix.bsp_rev=MTK6789-35965-1
@@ -283,6 +286,10 @@ ro.surface_flinger.supports_background_blur=1
 ro.surface_flinger.use_color_management=true
 ro.surface_flinger.use_content_detection_for_refresh_rate=false
 vendor.debug.sf.latch_unsignaled=1
+
+# TEE
+ro.vendor.mtk_tee_gp_support=1
+ro.vendor.mtk_trustonic_tee_support=1
 
 # Wi-Fi
 ro.hardware.wlan.dbs=0
