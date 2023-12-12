@@ -132,6 +132,9 @@ ro.vendor.composer_version=3.3
 debug.hwui.target_cpu_time_percent=70
 debug.hwui.use_hint_manager=false
 
+# Light
+ro.vendor.transsion.backlight_12bit=1
+
 # LMKD
 ro.lmk.filecache_min_kb=153600
 ro.lmk.kill_heaviest_task=true
