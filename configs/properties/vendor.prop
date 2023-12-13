@@ -68,6 +68,12 @@ ro.vendor.fm.platform=mt6631_6635
 # FUSE passthrough
 persist.sys.fuse.passthrough.enable=true
 
+# GPS
+ro.vendor.gps.chrdev=gps_drv_stp
+ro.vendor.mtk_agps_app=1
+ro.vendor.mtk_gps_support=1
+ro.vendor.mtk_log_hide_gps=0
+
 # Graphics
 debug.graphics.game_default_frame_rate.disabled=true
 debug.mediatek.appgamepq_compress=1
