@@ -281,6 +281,12 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     hardware/google/pixel/mm/fstab.zram.50p-1g:$(TARGET_COPY_OUT_VENDOR)/etc/fstab.zram
 
+# Neural networks
+PRODUCT_PACKAGES += \
+    android.hardware.neuralnetworks@1.0.vendor \
+    android.hardware.neuralnetworks@1.3.vendor \
+    libtextclassifier_hash.vendor
+
 # NFC
 PRODUCT_PACKAGES += \
     android.hardware.nfc-service.nxp \

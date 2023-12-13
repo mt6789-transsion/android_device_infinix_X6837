@@ -165,6 +165,11 @@ vendor.media.heif.highThreshold=20
 vendor.media.omx=0
 vendor.mtk.vdec.waitkeyframeforplay=9
 
+# Neural Networks
+ro.vendor.mtk_nn.option=A,B,C,D,E,F,G,Z
+ro.vendor.mtk_nn_baseline_support=1
+ro.vendor.mtk_nn_quant_preferred=1
+
 # PQ
 ro.vendor.mtk_pq_color_mode=1
 ro.vendor.mtk_pq_support=2
