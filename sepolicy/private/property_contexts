@@ -6,3 +6,5 @@ ro.mtk_cam_stereo_camera_support    u:object_r:system_mtk_camera_prop:s0
 RUNTIME_OVERRIDE_LOG_LEVEL          u:object_r:exported_system_prop:s0
 RUNTIME_OVERRIDE_OPENCL_MEM_TYPE    u:object_r:exported_system_prop:s0
 jpeg.exif.icc.profile               u:object_r:exported_system_prop:s0
+# SVN
+ro.product.svn                      u:object_r:build_prop:s0
