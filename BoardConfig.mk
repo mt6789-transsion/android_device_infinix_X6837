@@ -43,6 +43,9 @@ BOARD_MKBOOTIMG_ARGS += --header_version $(BOARD_BOOT_HEADER_VERSION)
 TARGET_BOOTLOADER_BOARD_NAME := Infinix-X6837
 TARGET_NO_BOOTLOADER := true
 
+# Broken Rules
+BUILD_BROKEN_DUP_RULES := true
+
 # Build the 32 bit targets
 TARGET_2ND_ARCH := arm
 TARGET_2ND_ARCH_VARIANT := armv8-2a
@@ -80,6 +83,9 @@ BOARD_VENDOR_RAMDISK_KERNEL_MODULES := $(sort $(BOARD_VENDOR_RAMDISK_KERNEL_MODU
 
 BOARD_VENDOR_KERNEL_MODULES_LOAD := $(strip $(shell cat $(KERNEL_PATH)/vendor_dlkm/modules.load))
 BOARD_VENDOR_KERNEL_MODULES := $(wildcard $(KERNEL_PATH)/vendor_dlkm/*.ko)
+
+# OTA assert
+TARGET_OTA_ASSERT_DEVICE := X6837,Infinix-X6837
 
 # Partitions
 BOARD_FLASH_BLOCK_SIZE := 262144 # BOARD_KERNEL_PAGESIZE * 64
@@ -131,6 +137,9 @@ TARGET_USERIMAGES_USE_F2FS := true
 # Security Patch
 BOOT_SECURITY_PATCH := $(PLATFORM_SECURITY_PATCH)
 VENDOR_SECURITY_PATCH := $(PLATFORM_SECURITY_PATCH)
+
+# VNDK
+BOARD_VNDK_VERSION := current
 
 # Inherit the proprietary files
 include vendor/infinix/X6837/BoardConfigVendor.mk
