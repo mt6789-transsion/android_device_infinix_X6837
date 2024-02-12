@@ -53,7 +53,7 @@ on init
     write /sys/devices/platform/soc/11270000.ufshci/clkgate_enable 0
 
     # Set teo as cpu idle governor
-    # teo placeholder
+    write /sys/devices/system/cpu/cpuidle/current_governor teo
 
 ## Utilization Clamping
     # Tuning
