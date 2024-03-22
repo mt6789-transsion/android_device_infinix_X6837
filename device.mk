@@ -50,6 +50,11 @@ BOARD_SHIPPING_API_LEVEL := 31
 PRODUCT_SHIPPING_API_LEVEL := 31
 PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
 
+# Boot control HAL
+PRODUCT_PACKAGES += \
+    android.hardware.boot-service.default_recovery \
+    com.android.hardware.boot
+
 # Dynamic partitions
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 
