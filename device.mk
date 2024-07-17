@@ -347,6 +347,16 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/sensors/hals.conf:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/hals.conf
 
+# Shims & VNDK
+PRODUCT_PACKAGES += \
+    libbase_shim \
+    libcamera_metadata_shim \
+    libprocessgroup_shim \
+    libstagefright_foundation-v33 \
+    libtinyxml2-v34 \
+    libunwindstack.vendor \
+    libutilscallstack.vendor
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
