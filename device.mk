@@ -109,6 +109,22 @@ PRODUCT_PACKAGES += \
     android.hardware.boot-service.default_recovery \
     com.android.hardware.boot
 
+# Camera
+PRODUCT_PACKAGES += \
+    android.hardware.camera.common@1.0.vendor \
+    android.hardware.camera.device@3.6.vendor \
+    android.hardware.camera.provider@2.6.vendor
+
+PRODUCT_PACKAGES += \
+    libdng_sdk.vendor \
+    libexif.vendor \
+    libexpat.vendor \
+    libpiex \
+    libpng.vendor
+
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/camera/cam3atms_profiles.xml:$(TARGET_COPY_OUT_VENDOR)/etc/cam3atms_profiles.xml
+
 # Control groups/Task profiles
 PRODUCT_COPY_FILES += \
     system/core/libprocessgroup/profiles/cgroups.json:$(TARGET_COPY_OUT_VENDOR)/etc/cgroups.json \
