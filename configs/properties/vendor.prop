@@ -296,6 +296,9 @@ vendor.debug.sf.latch_unsignaled=1
 ro.vendor.mtk_tee_gp_support=1
 ro.vendor.mtk_trustonic_tee_support=1
 
+# UVC
+ro.usb.uvc.enabled=true
+
 # Wi-Fi
 ro.hardware.wlan.dbs=0
 ro.vendor.wifi.sap.concurrent.iface=ap1
