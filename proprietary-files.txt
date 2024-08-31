@@ -1233,6 +1233,11 @@ vendor/data/camera/watermark/watermark_640x480.nv21
 vendor/data/camera/watermark/watermark_640x480.yuyv
 vendor/data/camera/watermark/watermark_config
 
+# Charger
+system/bin/kpoc_charger
+system/etc/init/kpoc_charger.rc
+system/lib64/libshowlogo.so
+
 # Display
 vendor/lib64/libaal_mtk.so
 vendor/lib64/mt6789/libaalservice.so;SYMLINK=vendor/lib64/libaalservice.so
