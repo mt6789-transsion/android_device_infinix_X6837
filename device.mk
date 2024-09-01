@@ -304,7 +304,8 @@ PRODUCT_ENFORCE_RRO_TARGETS := *
 PRODUCT_PACKAGES += \
     FrameworksResTarget \
     SettingsProviderResTarget \
-    SettingsResTarget
+    SettingsResTarget \
+    SystemUIResTarget
 
 # Permissions
 PRODUCT_COPY_FILES += \
