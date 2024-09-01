@@ -1650,6 +1650,11 @@ vendor/lib64/libmvpuop_mtk_cv.so
 vendor/lib64/libmvpuop_mtk_nn.so
 vendor/lib64/libvpu5.so
 
+# Misc
+vendor/etc/init/init.otg.rc
+vendor/lib/libimsg_log.so
+vendor/lib64/libimsg_log.so
+
 # Neural Networks
 vendor/bin/hw/android.hardware.neuralnetworks-shim-service-mtk
 vendor/etc/armnn_app.config
