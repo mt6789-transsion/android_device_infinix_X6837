@@ -305,7 +305,8 @@ PRODUCT_PACKAGES += \
     FrameworksResTarget \
     SettingsProviderResTarget \
     SettingsResTarget \
-    SystemUIResTarget
+    SystemUIResTarget \
+    TetheringConfigTarget
 
 # Permissions
 PRODUCT_COPY_FILES += \
