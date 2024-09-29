@@ -28,3 +28,13 @@ ro.mtk_key_manager_support                  u:object_r:vendor_mtk_default_prop:s
 # Media
 vendor.gce.test                             u:object_r:vendor_mtk_venc_debug_prop:s0 exact
 vendor.sys.media.target.version             u:object_r:vendor_mtk_media_target_version_prop:s0 exact
+# Fingerprint
+persist.vendor.goodix.dump_data             u:object_r:vendor_fingerprint_prop:s0
+persist.vendor.sys.fp.goodix.spmt.flag      u:object_r:vendor_fingerprint_prop:s0
+vendor.fp.goodix.X.offset                   u:object_r:vendor_fingerprint_prop:s0
+vendor.fp.goodix.Y.offset                   u:object_r:vendor_fingerprint_prop:s0
+vendor.fp.transsion.lcmname                 u:object_r:vendor_fingerprint_prop:s0
+vendor.fp.currentUid                        u:object_r:vendor_fingerprint_prop:s0
+persist.vendor.fp.sensorUid                 u:object_r:vendor_fingerprint_prop:s0
+persist.vendor.sys.fp.fod.location.X_Y      u:object_r:vendor_fingerprint_prop:s0
+persist.vendor.sys.fp.fod.size.width_height u:object_r:vendor_fingerprint_prop:s0

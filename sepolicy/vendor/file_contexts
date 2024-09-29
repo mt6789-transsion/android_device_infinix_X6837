@@ -68,3 +68,8 @@
 # MediaTek MMS
 /(vendor|system\/vendor)/bin/hw/vendor\.mediatek\.hardware\.mms-service                        u:object_r:mtk_hal_mms_exec:s0
 /vendor/lib64/vendor\.mediatek\.hardware\.mms-V[0-9]+-ndk\.so  u:object_r:same_process_hal_file:s0
+# Fingerprint
+/(system\/vendor|vendor)/bin/hw/android\.hardware\.biometrics\.fingerprint@2\.1-service         u:object_r:hal_fingerprint_default_exec:s0
+/dev/fpsensor                                                                                   u:object_r:fpsensor_fp_device:s0
+/sys/kernel/tran_fp(/.*)?                                                                       u:object_r:sysfs_fp_name_path:s0
+/data/vendor/goodix/gf_data(/.*)?                                                               u:object_r:vendor_gf_data_file:s0

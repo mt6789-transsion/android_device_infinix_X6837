@@ -25,3 +25,6 @@ type sysfs_OTG_CTL_file, fs_type, sysfs_type;
 type sysfs_OTG_STATE_file, fs_type, sysfs_type;
 # Touch
 type proc_game_state, fs_type, proc_type;
+# Fingerprint
+type sysfs_fp_name_path, fs_type, sysfs_type;
+type vendor_gf_data_file, file_type, data_file_type;

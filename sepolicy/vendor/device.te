@@ -1,2 +1,4 @@
 # NFC
 type nfc_device, dev_type;
+# Fingerprint
+type fpsensor_fp_device, dev_type;
