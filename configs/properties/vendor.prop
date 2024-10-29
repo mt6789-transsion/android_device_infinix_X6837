@@ -1,0 +1,23 @@
+# Connsys
+persist.vendor.connsys.chipid=-1
+persist.vendor.connsys.dynamic.dump=0
+persist.vendor.connsys.fm_chipid=mt6631_6635
+persist.vendor.connsys.patch.version=-1
+ro.vendor.connsys.dedicated.log.port=bt,wifi,gps,mcu
+ro.vendor.connsys.dedicated.log=0
+vendor.connsys.driver.ready=no
+
+# FM
+ro.vendor.fm.platform=mt6631_6635
+
+# FUSE passthrough
+persist.sys.fuse.passthrough.enable=true
+
+# LMKD
+ro.lmk.filecache_min_kb=153600
+ro.lmk.kill_heaviest_task=true
+ro.lmk.kill_timeout_ms=50
+
+# SoC
+ro.soc.manufacturer=Mediatek
+ro.soc.model=MT6789V/CD
