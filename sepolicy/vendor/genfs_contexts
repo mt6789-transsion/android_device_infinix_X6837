@@ -1,0 +1,3 @@
+# Torch
+genfscon sysfs /devices/virtual/sub_torch/sub_torch/sub_torch_level       u:object_r:sysfs_sub_torch_file:s0
+genfscon sysfs /devices/virtual/torch/torch/torch_level                   u:object_r:sysfs_torch_file:s0

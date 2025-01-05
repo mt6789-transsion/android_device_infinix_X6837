@@ -6,3 +6,6 @@ type vendor_watermark_data_file, file_type, data_file_type, mlstrustedobject;
 
 # Trancam
 type sysfs_tran_cam_file, fs_type, sysfs_type;
+# Torch
+type sysfs_sub_torch_file, fs_type, sysfs_type;
+type sysfs_torch_file, fs_type, sysfs_type;
