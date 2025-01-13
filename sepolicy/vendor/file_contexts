@@ -30,3 +30,4 @@
 /vendor/lib(64)?/(mt[0-9]+[a-z]*/)?libmml\.so        u:object_r:same_process_hal_file:s0
 /vendor/lib(64)?/(mt[0-9]+[a-z]*/)?libpq_sec\.so     u:object_r:same_process_hal_file:s0
 /vendor/lib(64)?/libsdrparser\.so                    u:object_r:same_process_hal_file:s0
+/sys/class/sensordrv/tran_imgsensor/tran_imgsensor_info                                            u:object_r:tran_imgsensor_info_file:s0
