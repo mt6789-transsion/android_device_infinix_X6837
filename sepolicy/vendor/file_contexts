@@ -35,3 +35,4 @@
 # Trancam Data
 /data/vendor/meg_working_dir(/.*)?                                                                 u:object_r:transsion_camera_meghdr_file:s0
 /data/vendor/arcsoft(/.*)?                                                                         u:object_r:vendor_arcsoft_data_file:s0
+/data/vendor/camera_portrait(/.*)?                                                                 u:object_r:vendor_portrait_data_file:s0

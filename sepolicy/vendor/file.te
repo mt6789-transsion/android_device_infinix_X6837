@@ -14,3 +14,4 @@ type transsion_camera_data_meghumaneffect_file, file_type, data_file_type;
 # Trancam Data
 type transsion_camera_meghdr_file, file_type, data_file_type;
 type vendor_arcsoft_data_file, file_type, data_file_type;
+type vendor_portrait_data_file, file_type, data_file_type, mlstrustedobject;
