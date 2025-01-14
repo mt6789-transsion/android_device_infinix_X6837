@@ -20,3 +20,5 @@ allow mtk_hal_camera {
     vendor_watermark_data_file
 }:file create_file_perms;
 r_dir_file(mtk_hal_camera, sysfs_sensor)
+    transsion_camera_data_meghumaneffect_file
+    transsion_camera_data_meghumaneffect_file
