@@ -22,3 +22,5 @@ allow mtk_hal_camera {
 r_dir_file(mtk_hal_camera, sysfs_sensor)
     transsion_camera_data_meghumaneffect_file
     transsion_camera_data_meghumaneffect_file
+    transsion_camera_meghdr_file
+    transsion_camera_meghdr_file

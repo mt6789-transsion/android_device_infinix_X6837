@@ -11,3 +11,5 @@ type sysfs_sub_torch_file, fs_type, sysfs_type;
 type sysfs_torch_file, fs_type, sysfs_type;
 type tran_imgsensor_info_file, fs_type, sysfs_type;
 type transsion_camera_data_meghumaneffect_file, file_type, data_file_type;
+# Trancam Data
+type transsion_camera_meghdr_file, file_type, data_file_type;
