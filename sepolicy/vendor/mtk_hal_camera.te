@@ -19,3 +19,4 @@ allow mtk_hal_camera {
     transsion_camera_data_file
     vendor_watermark_data_file
 }:file create_file_perms;
+r_dir_file(mtk_hal_camera, sysfs_sensor)
