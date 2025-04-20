@@ -32,5 +32,9 @@ IGNORE_PREFER32_ON_DEVICE := true
 TARGET_DYNAMIC_64_32_MEDIASERVER := true
 TARGET_DYNAMIC_64_32_DRMSERVER := true
 
+# Platform
+TARGET_BOARD_PLATFORM := mt6789
+BOARD_HAS_MTK_HARDWARE := true
+
 # Inherit the proprietary files
 include vendor/infinix/X6837/BoardConfigVendor.mk
