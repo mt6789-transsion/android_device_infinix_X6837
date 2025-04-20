@@ -59,6 +59,10 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/generic_ramdisk.mk)
 # Include GSI keys
 $(call inherit-product, $(SRC_TARGET_DIR)/product/developer_gsi_keys.mk)
 
+# Kernel
+PRODUCT_ENABLE_UFFD_GC := true
+PRODUCT_CHECK_PREBUILT_MAX_PAGE_SIZE := false
+
 # Project ID Quota
 $(call inherit-product, $(SRC_TARGET_DIR)/product/emulated_storage.mk)
 
