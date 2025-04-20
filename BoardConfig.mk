@@ -14,5 +14,11 @@ TARGET_ARCH_VARIANT := armv8-2a-dotprod
 TARGET_CPU_ABI := arm64-v8a
 TARGET_CPU_VARIANT := cortex-a76
 
+# Enable 64-bit for non-zygote.
+ZYGOTE_FORCE_64 := true
+IGNORE_PREFER32_ON_DEVICE := true
+TARGET_DYNAMIC_64_32_MEDIASERVER := true
+TARGET_DYNAMIC_64_32_DRMSERVER := true
+
 # Inherit the proprietary files
 include vendor/infinix/X6837/BoardConfigVendor.mk
