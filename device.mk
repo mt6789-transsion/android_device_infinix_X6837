@@ -140,5 +140,11 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/mediatek \
     hardware/mediatek/libmtkperf_client
 
+# VNDK
+PRODUCT_PACKAGES += \
+    libbinder-v31 \
+    libhidlbase-v31 \
+    libutils-v31
+
 # Inherit the proprietary files
 $(call inherit-product, vendor/infinix/X6837/X6837-vendor.mk)
