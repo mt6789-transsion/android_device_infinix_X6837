@@ -206,7 +206,7 @@ on property:sys.boot_completed=1
     write /sys/devices/system/cpu/cpufreq/policy6/scaling_governor "schedutil"
     write /sys/devices/system/cpu/cpufreq/policy0/schedutil/rate_limit_us 500
     write /sys/devices/system/cpu/cpufreq/policy6/schedutil/rate_limit_us 500
-    write /sys/devices/platform/soc/11270000.ufshci/clkgate_enable 0
+    write /sys/devices/platform/soc/11270000.ufshci/clkgate_enable 1
 
     # GED GPU DVFS tuning now that ged.ko is loaded
     write /sys/kernel/ged/hal/loading_base_dvfs_step 259
