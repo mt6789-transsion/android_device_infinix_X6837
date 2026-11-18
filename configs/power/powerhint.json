@@ -17,7 +17,8 @@
       "ResetOnInit": true,
       "Comments": [
         "It is userspace gov, powerhal will have exclusive and direct control of the freq"
-      ]
+      ],
+      "DefaultIndex": 8
     },
     {
       "Name": "RestrictedCpuset",
