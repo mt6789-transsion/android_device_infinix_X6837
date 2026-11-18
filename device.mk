@@ -306,7 +306,8 @@ PRODUCT_PACKAGES += \
     SettingsProviderResTarget \
     SettingsResTarget \
     SystemUIResTarget \
-    TetheringConfigTarget
+    TetheringConfigTarget \
+    WifiResTarget
 
 # Permissions
 PRODUCT_COPY_FILES += \
