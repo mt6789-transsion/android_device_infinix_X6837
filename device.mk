@@ -91,6 +91,9 @@ PRODUCT_PACKAGES += \
     libion.vendor \
     libui.vendor
 
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/gralloc/gpu_capabilities.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/gpu_capabilities.xml
+
 # Dynamic partitions
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 

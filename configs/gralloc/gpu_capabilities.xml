@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<capabilities version="1.0">
+    <ip_capabilities ip="GPU">
+        <feature name="FORMAT_R10G10B10A2" permission="RW"/>
+        <feature name="FORMAT_R16G16B16A16_FLOAT" permission="RW"/>
+        <feature name="FORMAT_RGB16" permission="RW"/>
+        <feature name="FORMAT_DEPTH_STENCIL" permission="RW"/>
+        <feature name="AFBC_16X16" permission="RW"/>
+        <feature name="AFBC_32X8" permission="RW"/>
+        <feature name="AFBC_BLOCK_SPLIT" permission="RW"/>
+        <feature name="AFBC_YUV" permission="RW"/>
+    </ip_capabilities>
+    <ip_capabilities ip="DPU">
+        <feature name="FORMAT_R10G10B10A2" permission="RO"/>
+        <feature name="AFBC_32X8" permission="RO"/>
+        <feature name="AFBC_BLOCK_SPLIT" permission="RO"/>
+    </ip_capabilities>
+    <!-- MT6789 VENC/MDP does not support AFBC input; keep VPU buffers linear so
+         GPU-rendered video encoder surfaces (CapCut, Alight Motion, screenrecord)
+         encode cleanly via c2.mtk.avc.encoder without green stripes. -->
+    <ip_capabilities ip="VPU">
+    </ip_capabilities>
+    <ip_capabilities ip="CAM">
+        <feature name="AFBC_16X16" permission="WO"/>
+    </ip_capabilities>
+</capabilities>
