@@ -79,9 +79,11 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_PACKAGES += \
     android.hardware.graphics.allocator-V2-ndk.vendor \
+    android.hardware.graphics.allocator@4.0-service-mediatek \
     android.hardware.graphics.allocator@4.0.vendor \
     android.hardware.graphics.common-V7-ndk.vendor \
     android.hardware.graphics.composer3-V4-ndk.vendor \
+    android.hardware.graphics.mapper@4.0-impl-mediatek \
     android.hardware.graphics.mapper@4.0.vendor \
     dmabuf_dump \
     libdmabufheap.vendor \
