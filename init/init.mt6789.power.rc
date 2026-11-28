@@ -167,6 +167,7 @@ on post-fs-data
     chmod 0664 /sys/kernel/ged/hal/ged_npu_hint
 
     # multi-gen LRU & memory tuning
+    write /sys/kernel/mm/lru_gen/enabled y
         write /proc/sys/vm/lowmem_reserve_ratio "0 0 0"
     write /proc/sys/vm/kswapd_threads 1
 
