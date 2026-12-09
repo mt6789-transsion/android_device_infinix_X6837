@@ -1,0 +1,4 @@
+get_prop(vpud_native, vendor_mtk_venc_debug_prop);
+get_prop(mediacodec, vendor_mtk_venc_debug_prop);
+dontaudit vpud_native default_prop:file read;
+dontaudit mediacodec default_prop:file read;
