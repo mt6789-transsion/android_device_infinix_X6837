@@ -1,2 +1,4 @@
 # Trancam
 type hal_trancamserver_hwservice, hwservice_manager_type;
+# NXP NFC
+type nxpnfc_hwservice, hwservice_manager_type;

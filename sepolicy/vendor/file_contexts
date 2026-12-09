@@ -63,3 +63,5 @@
 # USB OTG
 /sys/devices/platform/odm/odm:tran_battery/OTG_CTL                                      u:object_r:sysfs_OTG_CTL_file:s0
 /sys/devices/platform/extcon_usb/extcon/extcon0/cable.1/state                           u:object_r:sysfs_OTG_STATE_file:s0
+# NFC
+/dev/nxpnfc                                                                             u:object_r:nfc_device:s0
