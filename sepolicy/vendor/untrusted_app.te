@@ -1,0 +1,4 @@
+allow untrusted_app unlabeled:filesystem getattr;
+allow untrusted_app_32 unlabeled:filesystem getattr;
+
+get_prop(untrusted_app, vendor_camera_prop)
