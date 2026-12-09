@@ -23,3 +23,5 @@ type proc_gesture_function, fs_type, proc_type, sysfs_type;
 # USB OTG
 type sysfs_OTG_CTL_file, fs_type, sysfs_type;
 type sysfs_OTG_STATE_file, fs_type, sysfs_type;
+# Touch
+type proc_game_state, fs_type, proc_type;
