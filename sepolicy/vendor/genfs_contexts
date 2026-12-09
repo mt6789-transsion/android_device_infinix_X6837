@@ -64,3 +64,6 @@ genfscon sysfs /devices/platform/extcon_usb/extcon/extcon0/cable.1/name         
 genfscon sysfs /devices/platform/extcon_usb/extcon/extcon1/cable.0/name             u:object_r:sysfs_extcon:s0
 genfscon sysfs /devices/platform/extcon_usb/extcon/extcon1/cable.1/name             u:object_r:sysfs_extcon:s0
 genfscon sysfs /devices/platform/soc/14800000.dp_tx/extcon/dp_audio/cable.0/name    u:object_r:sysfs_extcon:s0
+# Battery
+genfscon sysfs /devices/platform/odm/odm:usb_switch/power_supply/usb_switch                          u:object_r:sysfs_battery:s0
+genfscon sysfs /devices/platform/soc/10026000.pwrap/10026000.pwrap:mt6366/mt6358-chrdet/power_supply u:object_r:sysfs_batteryinfo:s0

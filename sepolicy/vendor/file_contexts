@@ -57,3 +57,9 @@
 /data/vendor/camera_portrait(/.*)?                                                                 u:object_r:vendor_portrait_data_file:s0
 # Trustonic
 /(vendor|system/vendor)/bin/kmsetkey_ca.trustonic                                                  u:object_r:trustonic_kmsetkey_ca_exec:s0
+# BatteryInfo
+/sys/devices/platform/soc/1101a000.i2c/i2c-6/6-006b/power_supply/charger(/.*)?          u:object_r:sysfs_batteryinfo:s0
+
+# USB OTG
+/sys/devices/platform/odm/odm:tran_battery/OTG_CTL                                      u:object_r:sysfs_OTG_CTL_file:s0
+/sys/devices/platform/extcon_usb/extcon/extcon0/cable.1/state                           u:object_r:sysfs_OTG_STATE_file:s0
