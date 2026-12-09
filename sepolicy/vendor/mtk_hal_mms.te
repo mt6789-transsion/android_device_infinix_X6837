@@ -1,0 +1,7 @@
+allow mtk_hal_mms mtk_hal_mms_service:service_manager { add find };
+allow mtk_hal_mms self:capability sys_nice;
+
+# Allow non-isolated apps (GPUAUX RenderThread) to call IMms for hardware video conversion
+allow { appdomain -isolated_app_all } mtk_hal_mms_service:service_manager find;
+binder_call({ appdomain -isolated_app_all }, mtk_hal_mms)
+binder_call(mtk_hal_mms, { appdomain -isolated_app_all })
