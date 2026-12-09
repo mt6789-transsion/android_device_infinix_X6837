@@ -20,4 +20,3 @@ type vendor_arcsoft_data_file, file_type, data_file_type;
 type vendor_portrait_data_file, file_type, data_file_type, mlstrustedobject;
 # Gesture
 type proc_gesture_function, fs_type, proc_type, sysfs_type;
-type proc_main_gesture_flag, fs_type, proc_type, sysfs_type;
