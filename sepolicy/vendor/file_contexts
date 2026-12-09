@@ -65,3 +65,6 @@
 /sys/devices/platform/extcon_usb/extcon/extcon0/cable.1/state                           u:object_r:sysfs_OTG_STATE_file:s0
 # NFC
 /dev/nxpnfc                                                                             u:object_r:nfc_device:s0
+# MediaTek MMS
+/(vendor|system\/vendor)/bin/hw/vendor\.mediatek\.hardware\.mms-service                        u:object_r:mtk_hal_mms_exec:s0
+/vendor/lib64/vendor\.mediatek\.hardware\.mms-V[0-9]+-ndk\.so  u:object_r:same_process_hal_file:s0
