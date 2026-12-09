@@ -1,2 +1,7 @@
 # Camera Watermark
 vendor_internal_prop(vendor_transsion_camera_watermark_support_prop)
+# Display & Media
+vendor_internal_prop(vendor_mtk_debug_sf_duration_prop)
+vendor_internal_prop(vendor_mtk_boot_perf_prop)
+vendor_internal_prop(vendor_mtk_venc_debug_prop)
+vendor_internal_prop(vendor_mtk_media_target_version_prop)

@@ -17,3 +17,14 @@ ro.vendor.vt_hevc_support                            u:object_r:vendor_mtk_vendo
 vendor.tee.googlekey.status                          u:object_r:vendor_mtk_trustonic_tee_prop:s0
 # NFC properties
 persist.vendor.nfc.            u:object_r:vendor_nfc_prop:s0
+# Display
+ro.vendor.mtk_hdr_video_support             u:object_r:vendor_mtk_default_prop:s0
+vendor.debug.sf.dynamic_duration.           u:object_r:vendor_mtk_debug_sf_duration_prop:s0
+ro.boot.perf_state                          u:object_r:vendor_mtk_boot_perf_prop:s0
+
+# Key manager
+ro.mtk_key_manager_support                  u:object_r:vendor_mtk_default_prop:s0
+
+# Media
+vendor.gce.test                             u:object_r:vendor_mtk_venc_debug_prop:s0 exact
+vendor.sys.media.target.version             u:object_r:vendor_mtk_media_target_version_prop:s0 exact
