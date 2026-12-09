@@ -1,0 +1,5 @@
+recovery_only(`
+allow recovery exfat:dir r_dir_perms;
+allow recovery exfat:file r_file_perms;
+allow recovery sysfs_devices_block:file rw_file_perms;
+')
